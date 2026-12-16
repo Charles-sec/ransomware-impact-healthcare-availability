@@ -83,7 +83,7 @@ Runs are reproducible: seeds start at `BASE_SEED = 1000`.
 
 ## Author
 
-[Your name] | Cybersecurity Analyst | [LinkedIn]
+Charles Ojo | Cybersecurity Analyst | www.linkedin.com/in/charles-ojo-103735187
 
 ## License
 
